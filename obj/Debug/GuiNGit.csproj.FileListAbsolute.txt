@@ -1,0 +1,10 @@
+D:\KULIAH\semester 4\konstruksi PL\GuiNGit\GuiNGit\bin\Debug\GuiNGit.exe.config
+D:\KULIAH\semester 4\konstruksi PL\GuiNGit\GuiNGit\bin\Debug\GuiNGit.exe
+D:\KULIAH\semester 4\konstruksi PL\GuiNGit\GuiNGit\bin\Debug\GuiNGit.pdb
+D:\KULIAH\semester 4\konstruksi PL\GuiNGit\GuiNGit\obj\Debug\GuiNGit.csproj.AssemblyReference.cache
+D:\KULIAH\semester 4\konstruksi PL\GuiNGit\GuiNGit\obj\Debug\GuiNGit.Form1.resources
+D:\KULIAH\semester 4\konstruksi PL\GuiNGit\GuiNGit\obj\Debug\GuiNGit.Properties.Resources.resources
+D:\KULIAH\semester 4\konstruksi PL\GuiNGit\GuiNGit\obj\Debug\GuiNGit.csproj.GenerateResource.cache
+D:\KULIAH\semester 4\konstruksi PL\GuiNGit\GuiNGit\obj\Debug\GuiNGit.csproj.CoreCompileInputs.cache
+D:\KULIAH\semester 4\konstruksi PL\GuiNGit\GuiNGit\obj\Debug\GuiNGit.exe
+D:\KULIAH\semester 4\konstruksi PL\GuiNGit\GuiNGit\obj\Debug\GuiNGit.pdb
